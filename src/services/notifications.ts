@@ -42,14 +42,14 @@ export const notificationsService = {
         name: 'Appointments',
         importance: Notifications.AndroidImportance.MAX,
         vibrationPattern: [0, 250, 250, 250],
-        lightColor: '#4F46E5',
+        lightColor: '#1B1F7A',
       });
 
       Notifications.setNotificationChannelAsync('reminders', {
         name: 'Reminders',
         importance: Notifications.AndroidImportance.HIGH,
         vibrationPattern: [0, 250, 250, 250],
-        lightColor: '#4F46E5',
+        lightColor: '#1B1F7A',
       });
     }
 
