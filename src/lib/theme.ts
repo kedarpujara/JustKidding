@@ -1,57 +1,57 @@
 import { Platform } from 'react-native';
 
 export const colors = {
-  // Primary - Soft Coral (warm, inviting, kid-friendly)
+  // Primary - Deep Indigo (from the EChikitsa logo, option 2: calm, premium, trustworthy)
   primary: {
-    50: '#FFF5F3',
-    100: '#FFE8E3',
-    200: '#FFD5CC',
-    300: '#FFB8A8',
-    400: '#FF9580',
-    500: '#FF7A5C',
-    600: '#F06449',
-    700: '#D94D34',
-    800: '#B33D2A',
-    900: '#8F3122',
+    50: '#EEF0FF',
+    100: '#E0E3FF',
+    200: '#C7CCFF',
+    300: '#A5ACFC',
+    400: '#6D74E8',
+    500: '#3B3FBF',
+    600: '#262A9E',
+    700: '#1B1F7A',
+    800: '#161A63',
+    900: '#111344',
   },
 
-  // Secondary - Soft Teal (calming, trustworthy)
+  // Secondary - Teal (the logo gradient's healing accent)
   secondary: {
-    50: '#F0FDFA',
-    100: '#CCFBF1',
-    200: '#99F6E4',
-    300: '#5EEAD4',
-    400: '#2DD4BF',
-    500: '#14B8A6',
-    600: '#0D9488',
-    700: '#0F766E',
-    800: '#115E59',
-    900: '#134E4A',
+    50: '#EFFCFA',
+    100: '#D7F7F2',
+    200: '#B2EFE7',
+    300: '#7FE0D6',
+    400: '#3CC9BE',
+    500: '#0FB5AE',
+    600: '#0A9992',
+    700: '#0B7A76',
+    800: '#0D615E',
+    900: '#0F504D',
   },
 
-  // Accent - Sunshine Yellow (playful, happy)
+  // Accent - Cyan (digital / online-care highlight from the logo signal arcs)
   accent: {
-    50: '#FFFEF5',
-    100: '#FEF3C7',
-    200: '#FDE68A',
-    300: '#FCD34D',
-    400: '#FADF4A',
-    500: '#EAB308',
-    600: '#CA8A04',
-    700: '#A16207',
-    800: '#854D0E',
-    900: '#713F12',
+    50: '#ECFEFF',
+    100: '#CFFAFE',
+    200: '#A5F3FC',
+    300: '#67E8F9',
+    400: '#22D3EE',
+    500: '#06B6D4',
+    600: '#0891B2',
+    700: '#0E7490',
+    800: '#155E75',
+    900: '#164E63',
   },
 
-  // Playful palette - additional kid-friendly colors
+  // Supporting palette - soft clinical blues and teals
   playful: {
     sky: '#7DD3FC',
-    mint: '#86EFAC',
-    lavender: '#C4B5FD',
-    peach: '#FECACA',
-    sunshine: '#FDE68A',
+    mint: '#6EE7C8',
+    lavender: '#C7CCFF',
+    peach: '#BAE6FD',
+    sunshine: '#99F6E4',
     bubble: '#E0E7FF',
-    coral: '#FF9580',
+    coral: '#3CC9BE',
   },
 
   // Success - Green
@@ -82,18 +82,18 @@ export const colors = {
     900: '#7F1D1D',
   },
 
-  // Neutral - Gray
+  // Neutral - Slate
   neutral: {
-    50: '#F9FAFB',
-    100: '#F3F4F6',
-    200: '#E5E7EB',
-    300: '#D1D5DB',
-    400: '#9CA3AF',
-    500: '#6B7280',
-    600: '#4B5563',
-    700: '#374151',
-    800: '#1F2937',
-    900: '#111827',
+    50: '#F8FAFC',
+    100: '#F1F5F9',
+    200: '#E2E8F0',
+    300: '#CBD5E1',
+    400: '#94A3B8',
+    500: '#64748B',
+    600: '#475569',
+    700: '#334155',
+    800: '#1E293B',
+    900: '#0F172A',
   },
 
   // Semantic colors
@@ -101,28 +101,29 @@ export const colors = {
   black: '#000000',
   transparent: 'transparent',
 
-  // Background colors - warmer tones
+  // Background colors - cool, clean clinical tones
   background: {
-    primary: '#FFFCFA',
-    secondary: '#FFF8F5',
-    tertiary: '#FFF1EB',
+    primary: '#FFFFFF',
+    secondary: '#F4F8FB',
+    tertiary: '#E8F1F6',
   },
 
-  // Text colors
+  // Text colors - deep navy from the logo wordmark
   text: {
-    primary: '#111827',
-    secondary: '#4B5563',
-    tertiary: '#9CA3AF',
+    primary: '#141A3A',
+    secondary: '#475569',
+    tertiary: '#94A3B8',
     inverse: '#FFFFFF',
   },
 
   // Border colors
   border: {
-    light: '#F3E8E4',
-    default: '#E8DCD7',
-    dark: '#9CA3AF',
+    light: '#E2E8F0',
+    default: '#CBD5E1',
+    dark: '#94A3B8',
   },
 };
+
 
 export const spacing = {
   xs: 4,
@@ -207,10 +208,10 @@ export const shadows = {
       elevation: 8,
     },
   }),
-  // Playful colored shadow for special elements
+  // Brand-colored shadow for special elements
   playful: Platform.select({
     ios: {
-      shadowColor: '#FF7A5C',
+      shadowColor: '#262A9E',
       shadowOffset: { width: 0, height: 4 },
       shadowOpacity: 0.25,
       shadowRadius: 12,
