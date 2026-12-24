@@ -6,3 +6,8 @@ expo-env.d.ts
 # @end expo-cli
 
 node_modules
+
+# Environment files (secrets — never commit)
+.env
+.env.*
+!.env.example
