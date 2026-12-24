@@ -2,6 +2,7 @@
   "expo": {
     "name": "JustKidding",
     "slug": "justkidding",
+    "owner": "kedarpujara",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -71,7 +72,7 @@
         "origin": false
       },
       "eas": {
-        "projectId": "your-project-id"
+        "projectId": "5d14327b-4b20-41a8-9173-9d8e707b391b"
       }
     },
     "notification": {
